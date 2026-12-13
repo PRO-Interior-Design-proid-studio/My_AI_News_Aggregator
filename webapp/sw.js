@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v289'; // Автоматически обновляется скриптом rest
+const CACHE_VERSION = 'v290'; // Автоматически обновляется скриптом rest
 
 const STATIC_FILES = [
     // Основные страницы
